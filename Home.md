@@ -1,7 +1,7 @@
 ## Welcome to the SUTS-for-CVLMs wiki!
 On the next four pages I will describe each of the four main test types 
+* [Absolute Frame Position](https://github.com/DavidK0/SUTS-for-CVLMs/wiki/Absolute-Frame-Position)
 * [Relative frame Position](https://github.com/DavidK0/SUTS-for-CVLMs/wiki/Relative-Frame-Position)
-* Absolute Frame Position
 * Relative Scene Position
 * Orientation
 
