@@ -10,3 +10,5 @@ The camera is placed randomly within a 'camera spot', which the following image 
 
 [[https://user-images.githubusercontent.com/9288945/182690909-95b1f969-a1e4-41fd-b573-3934e17a212e.png|width=500px]]
 
+The camera is placed randomly within that box, and points in a random direction defined by the cone starting at the center of the box.
+
