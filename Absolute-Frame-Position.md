@@ -14,3 +14,17 @@ To determine where an object lies in an image, I check each of the 8 corners of 
 ## Example Sentences
 Here are some randomly generate images and there associated generated sentences.
 
+[[https://user-images.githubusercontent.com/9288945/182669751-bcf965cd-2da1-4047-bb14-551f5fbc6709.png|width=400px]]
+
+|Type|True|False
+|---|---|---|
+|Basic|The baseball is on the bottom.|The baseball is at the top left.|
+|Long|Here is the baseball which is on the bottom.|Here is the baseball which is on the left.|
+|Adjective|A round baseball is on the bottom.|A round baseball is at the bottom left.|
+|Verb|A baseball sits on the bottom.|A baseball sits on the right.|
+|Question|Is the baseball on the bottom?|Is the baseball in the middle?|
+|Command|Put the baseball on the bottom!|Put the baseball at the bottom left!|
+|Picture Style|The baseball is on the bottom of this picture.|The baseball is at the top right of this picture.|
+|Render Style|A 3D render of a baseball is on the bottom.|A 3D render of a baseball is at the top left.|
+|Repeat Prompt|The baseball is on the bottom. on the bottom is the baseball.|The baseball is at the bottom right. at the bottom right is the baseball.|
+|Ungrammatical|Than baseball about is an on the bottom.|Than baseball about is an at the bottom right.|
