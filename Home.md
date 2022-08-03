@@ -1,5 +1,5 @@
 ## Welcome to the SUTS-for-CVLMs wiki!
-On the next four pages I will describe each of the four main test types 
+These four pages describe each of the four main test types so far. 
 * [Absolute Frame Position](https://github.com/DavidK0/SUTS-for-CVLMs/wiki/Absolute-Frame-Position)
 * [Relative frame Position](https://github.com/DavidK0/SUTS-for-CVLMs/wiki/Relative-Frame-Position)
 * [Relative Scene Position](https://github.com/DavidK0/SUTS-for-CVLMs/wiki/Relative-Scene-Position)
@@ -11,4 +11,4 @@ There are three more test types that I also hope to implement.
 * Relational Object Detection (not implemented)
 
 Additionally there is one test unrelated to spatial understanding.
-* Simple Object Detection
+* [Simple Object Detection](https://github.com/DavidK0/SUTS-for-CVLMs/wiki/Simple-Object-Detection)
