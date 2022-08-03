@@ -1,5 +1,11 @@
 The scene position of an object relative to another object describes the relation between the two objects with respect to the local orientation of one of the objects. Relative scene position is affected by the orientation of only one of the objects.
 
+## Detection
+Relative scene positions are defined by 4 'cones' of space around a given object. The cones rotated to align with the object. The following images shows the 4 cones around a cat.
+
+[[https://user-images.githubusercontent.com/9288945/182688912-110638c1-16e8-4cd3-bd78-2e09a9d12278.png|width=500px]]
+
+
 ## Examples
 Here is an example generated image and some associated sentences.
 
