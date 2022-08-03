@@ -25,6 +25,6 @@ Here are some randomly generate images and there associated generated sentences.
 |Question|Is the baseball on the bottom?|Is the baseball in the middle?|
 |Command|Put the baseball on the bottom!|Put the baseball at the bottom left!|
 |Picture Style|The baseball is on the bottom of this picture.|The baseball is at the top right of this picture.|
-|Render Style|A 3D render of a baseball is on the bottom.|A 3D render of a baseball is at the top left.|
+|Render Style|A 3D render of a baseball is the bottom.|A 3D render of a baseball at the top left.|
 |Repeat Prompt|The baseball is on the bottom. on the bottom is the baseball.|The baseball is at the bottom right. at the bottom right is the baseball.|
 |Ungrammatical|Than baseball about is an on the bottom.|Than baseball about is an at the bottom right.|
