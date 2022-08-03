@@ -12,7 +12,7 @@ To determine where an object lies in an image, I check each of the 8 corners of 
 [[https://user-images.githubusercontent.com/9288945/182664978-9df08306-d53e-4f8b-b59b-c41ba46a6bd6.jpg|width=400px]]
 
 ## Example Sentences
-Here are some randomly generate images and there associated generated sentences.
+Here is an example generate images and its associated generated sentences.
 
 [[https://user-images.githubusercontent.com/9288945/182669751-bcf965cd-2da1-4047-bb14-551f5fbc6709.png|width=400px]]
 
