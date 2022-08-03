@@ -15,5 +15,5 @@ Here is an example generated image and some associated sentences.
 |Question|Is a plate sideways?|Is a plate upside-down?|
 |Command|Put a plate sideways!|Put a plate upside-down!|
 |Ungrammatical|Than an about plate is a sideways.|Than an about plate is an upside-down.|
-|Picture Style|A picture of sideways a plate.|A picture of upside-down a plate.|
+|Picture Style|A picture of a sideways plate.|A picture of an upside-down plate.|
 |Render Style|A 3D render of a plate sideways.|A plate is upside-down.|
