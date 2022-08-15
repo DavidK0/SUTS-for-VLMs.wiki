@@ -11,15 +11,3 @@ The main test types so far are described at the following pages.
 
 Additionally there is one test unrelated to spatial understanding.
 * [Simple Object Detection](https://github.com/DavidK0/SUTS-for-CVLMs/wiki/Simple-Object-Detection)
-
-## Possible continuations
-There are three more test types that I could implement.
-* Absolute Scene Position (not implemented)
-* Size (not implemented)
-* Relational Object Detection (not implemented)
-
-Other improvements would be to add:
-* More objects
-* More scenes (indoors, in a forest, etc.)
-* More relation types (eg. 'near' and 'between')
-* Object counting (eg. "Two dogs are to the left").
